@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neural-bg: #020617;
+  --color-neural-surface: #0f172a;
+  --color-neural-card: #1e293b;
+  --color-neural-border: #334155;
+  --color-neural-cyan: #06b6d4;
+  --color-neural-purple: #6366f1;
+  --color-neural-pink: #ec4899;
+  --color-neural-green: #10b981;
+  --color-neural-amber: #f59e0b;
+
+  --font-geist-sans: var(--font-geist-sans);
+  --font-geist-mono: var(--font-geist-mono);
+}
+
+:root {
+  --background: #020617;
+  --foreground: #f8fafc;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  @apply antialiased;
+}
+
+@layer utilities {
+  .glow-cyan {
+    text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+  }
+  .glow-purple {
+    text-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+  }
+  .neural-card {
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.7) 100%);
+    @apply border border-neural-border rounded-xl backdrop-blur-sm shadow-xl;
+  }
+}
